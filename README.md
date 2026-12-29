@@ -1,5 +1,6 @@
 # circleci-orb-deterministic-zip
 
+[![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![CircleCI Build Status](https://circleci.com/gh/timo-reymann/circleci-orb-deterministic-zip.svg?style=shield "CircleCI Build Status")](https://circleci.com/gh/timo-reymann/circleci-orb-deterministic-zip)
 [![CircleCI Orb Version](https://badges.circleci.com/orbs/timo-reymann/deterministic-zip.svg)](https://circleci.com/orbs/registry/orb/timo-reymann/deterministic-zip)
 [![GitHub License](https://img.shields.io/badge/license-MIT-lightgrey.svg)](https://raw.githubusercontent.com/timo-reymann//master/LICENSE)
@@ -23,3 +24,7 @@ and [pull requests](https://github.com/timo-reymann/circleci-orb-deterministic-z
 ### Publish new release
 
 Tag according to semver spec, push and let CircleCI do the magic.
+
+## License
+
+This project is licensed under the terms of the [LICENSE](./LICENSE) file.
