@@ -1,5 +1,9 @@
 # circleci-orb-deterministic-zip
 
+<p align="center">
+	<img width="300" src="./.github/images/logo.png">
+</p>
+
 [![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![CircleCI Build Status](https://circleci.com/gh/timo-reymann/circleci-orb-deterministic-zip.svg?style=shield "CircleCI Build Status")](https://circleci.com/gh/timo-reymann/circleci-orb-deterministic-zip)
 [![CircleCI Orb Version](https://badges.circleci.com/orbs/timo-reymann/deterministic-zip.svg)](https://circleci.com/orbs/registry/orb/timo-reymann/deterministic-zip)
